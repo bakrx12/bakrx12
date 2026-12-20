@@ -10,7 +10,6 @@
     <a href="https://www.linkedin.com/in/bakrx12/"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"></a>
     <a href="https://www.upwork.com/freelancers/~01065fbd167df72126"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-6FDA44?logo=upwork&logoColor=fff"></a>
     <a href="#"><img alt="humbleCode" src="https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06"></a>
-    <a href="https://open.spotify.com/user/mum8rtxrvftgflkq1k8afonkw"><img alt="Spotify" src="https://img.shields.io/badge/Spotify-1ED760?logo=spotify&logoColor=white"></a>
   </p>
 </div>
 
